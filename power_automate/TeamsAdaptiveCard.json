@@ -1,0 +1,64 @@
+{
+  "type": "AdaptiveCard",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "🚀 Jenkins Build Report",
+      "weight": "Bolder",
+      "size": "Medium"
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "Build #",
+          "value": "${build_number}"
+        },
+        {
+          "title": "Status",
+          "value": "${status}"
+        },
+        {
+          "title": "Branch",
+          "value": "${branch}"
+        },
+        {
+          "title": "Tag",
+          "value": "${tag}"
+        },
+        {
+          "title": "Passed",
+          "value": "${passed}"
+        },
+        {
+          "title": "Failed",
+          "value": "${failed}"
+        },
+        {
+          "title": "Skipped",
+          "value": "${skipped}"
+        },
+        {
+          "title": "Start",
+          "value": "${start_time}"
+        },
+        {
+          "title": "End",
+          "value": "${end_time}"
+        }
+      ]
+    },
+    {
+      "type": "ActionSet",
+      "actions": [
+        {
+          "type": "Action.OpenUrl",
+          "title": "🔗 View Report",
+          "url": "${report_url}"
+        }
+      ]
+    }
+  ],
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.4"
+}

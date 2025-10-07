@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "build_number": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "branch": {
+      "type": "string"
+    },
+    "tag": {
+      "type": "string"
+    },
+    "report_url": {
+      "type": "string"
+    },
+    "start_time": {
+      "type": "string"
+    },
+    "end_time": {
+      "type": "string"
+    },
+    "passed": {
+      "type": "integer"
+    },
+    "failed": {
+      "type": "integer"
+    },
+    "skipped": {
+      "type": "integer"
+    }
+  }
+}
